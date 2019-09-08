@@ -1,6 +1,6 @@
 1.Yo como cliente quiero un programa funcional para crear circuitos digitales para desarrollar trabajos que directamente se relacionen con compuertas logicas. 
 
-2. Yo como cliente quiero conectar las diferentes compuertas con puntos de salida, para crear enlaces de compuertas combinadas
+2.Yo como cliente quiero conectar las diferentes compuertas con puntos de salida, para crear enlaces de compuertas combinadas
 
 3.Yo como cliente quiero brindar entradas a cada una de las compuertas exteriores para concluir con una salida que será resultado de operaciones logicas, que serán llevadas a cabo con tablas de verdad a nivel de codigo. 
  
