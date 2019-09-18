@@ -1,0 +1,10 @@
+Sobre este proyecto se deberá desarrollar un programa que implemente siete compuertas lógicas, con las cuales se podrá crear circuitos que utilicen las mismas para llegar a proporcionar un resultado que mantenga correlación con respecto a las entradas definidas, por lo que se deberá incluir una tabla de verdad que especifique cuales fueron las interacciones que se obtuvieron con cada entrada al pasar sobre las compuertas lógicas que se implementen en el circuito. 
+En el programa se podrá guardar cada uno de los diseños que se introduzcan por los clientes que le den uso, con el objetivo de crear una ventaja en cuanto a la facilidad y rapidez del diseño de estructuras. 
+El programa se desarrollará en Java y se utilizará la biblioteca de JavaFX para progresar en la parte de interfaz gráfica.
+Las demás funciones incorporadas serán las frecuentes en cualquier programa de diseño, guardar, editar, herramientas[...], por lo que la mayor importancia recaerá sobre las funciones más subjetivas. 
+
+Julio Varela(2019).
+Tecnologico de Costa Rica. 
+
+
+
