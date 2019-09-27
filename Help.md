@@ -1,0 +1,1 @@
+https://github.com/Jjvv21/Proyecto_I-Algoritmos_Datos_I/blob/master/Imagenes/TABLA_DE_VERDAD.jpg
